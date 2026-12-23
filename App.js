@@ -1,5 +1,5 @@
 import { reloadAppAsync } from 'expo';
-import AppMetrics from 'expo-app-metrics';
+import { AppMetrics } from 'expo-observe';
 import { Button, StyleSheet, Text, View } from 'react-native';
 
 // A native shared object that lives as long as the process, so it outlives a reload.
